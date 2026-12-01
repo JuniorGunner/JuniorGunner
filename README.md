@@ -1,8 +1,6 @@
-<!--<p align="center">
-  <img src="[SUA_URL_DE_CAPA_EM_ALTA_RESOLUCAO.png](https://share.gemini.google/8B1HxQHZrbg5)" alt="GUNNER DEV — Python Backend Engineer | Cloud | DevOps" width="100%" />
-</p>-->
-
-<h2 align="center">Senior Python Backend Engineer &nbsp;|&nbsp; AI Agent Systems &nbsp;|&nbsp; AWS & DevOps</h2>
+<p align="center">
+  <img src="https://github.com/JuniorGunner/JuniorGunner/blob/main/cover.jpeg" alt="GUNNER DEV — Python Backend Engineer | Cloud | DevOps" width="100%" />
+</p>
 
 <p align="center">
   <strong>10+ years in IT</strong> &bull; <strong>7+ years building backend & cloud systems</strong> &bull; <strong>B.S. in Computer Science</strong><br />
