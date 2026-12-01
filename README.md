@@ -8,9 +8,9 @@
 </p>
 
 <p align="center">
-  <a href="https://juniorgunner.github.io/portfolio/" target="_blank">
+  <!--<a href="https://juniorgunner.github.io/portfolio/" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-0d1117?style=for-the-badge&logo=githubpages&logoColor=00f0ff" alt="Portfolio" />
-  </a>
+  </a>-->
   <a href="https://www.linkedin.com/in/csfjunior90/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
