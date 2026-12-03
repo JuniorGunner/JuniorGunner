@@ -62,7 +62,7 @@
 <h3>Background & Highlights</h3>
 
 <ul>
-  <li><strong>Founder & AI Systems Engineer (2026–Present):</strong> Architecting multi-agent systems, generative media/voice pipelines, and serverless AWS workflows.</li>
+  <li><strong>Founder & AI Agents Engineer (2026–Present):</strong> Architecting multi-agent systems, generative media/voice pipelines, and serverless AWS workflows.</li>
   <li><strong>Senior Python Engineer @ ActivePrime — US (2024–2026):</strong> Led Python backend integrations, PostgreSQL performance/data engineering, AWS Ansible/CloudFormation automation, TDD standards, and Scrum Master facilitation.</li>
   <li><strong>Full-Stack & Backend Roles (2019–2024):</strong> Built Python/Angular, serverless AWS, and containerized microservices solutions across <em>act digital</em>, <em>Erudit (Spain)</em>, <em>Scrimmage (US)</em>, <em>Estante Mágica</em>, and <em>Votorantim</em>.</li>
   <li><strong>Education & Certifications:</strong> B.S. in Computer Science (UNISO) &bull; IT Technician (ETEC) &bull; EF SET C1 Advanced English (70/100).</li>
